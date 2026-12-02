@@ -5,7 +5,7 @@
 # --------------------------------------------------------------------------
 
 # syntax=docker/dockerfile:1
-ARG BASE_VERSION=15
+ARG BASE_VERSION=15.1
 ARG APP_VERSION=latest
 
 # Extract pre-built app from official upstream image
@@ -37,7 +37,7 @@ LABEL org.opencontainers.image.title="Homepage" \
 
 # Install runtime dependency only
 RUN pkg update && \
-    pkg install -y node22 && \
+    pkg install -y node24 && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
