@@ -18,14 +18,8 @@ Modern, fully static, fast, secure and highly customizable application dashboard
 | **Source** | [https://github.com/gethomepage/homepage](https://github.com/gethomepage/homepage) |
 | **Website** | [https://gethomepage.dev/](https://gethomepage.dev/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -110,6 +104,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Homepage** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install homepage
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -155,9 +157,16 @@ Open `http://<server>:3000` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `3000` | TCP | Web UI |
 
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
-**Base:** FreeBSD 15
+**Base:** FreeBSD 15.1
 
 ---
 
