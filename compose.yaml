@@ -27,7 +27,7 @@ services:
     image: ghcr.io/daemonless/homepage:latest
     container_name: homepage
     restart: unless-stopped
-    
+
     environment:
       - PUID=1000
       - PGID=1000
