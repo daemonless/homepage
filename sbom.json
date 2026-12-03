@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T10:14:16Z",
+  "generated": "2026-12-03T09:50:25Z",
   "image": "homepage",
   "tags": {
     "latest": {
-      "app_version": "2.9.0",
+      "app_version": "2.9.1",
       "arch": "amd64",
-      "generated": "2026-12-02T10:12:24Z",
+      "generated": "2026-12-03T09:49:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -302,7 +302,7 @@
               "ICU"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -324,7 +324,7 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
@@ -332,14 +332,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.70.0_1"
           },
           {
             "licenses": [
@@ -360,14 +360,14 @@
               "MIT"
             ],
             "name": "libuv",
-            "version": "1.52.1"
+            "version": "1.52.1_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.3"
+            "version": "9.4.3_1"
           },
           {
             "licenses": [
@@ -381,7 +381,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.1"
+            "version": "24.22.3"
           },
           {
             "licenses": [
@@ -417,7 +417,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           },
           {
             "licenses": [
@@ -432,7 +432,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -841,7 +841,7 @@
           {
             "name": "homepage",
             "purl": "",
-            "version": "2.9.0"
+            "version": "2.9.1"
           },
           {
             "name": "hpagent",
