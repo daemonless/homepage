@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T09:50:25Z",
+  "generated": "2026-12-11T17:29:32Z",
   "image": "homepage",
   "tags": {
     "latest": {
-      "app_version": "2.9.1",
+      "app_version": "2.10.0",
       "arch": "amd64",
-      "generated": "2026-12-03T09:49:40Z",
+      "generated": "2026-12-11T17:28:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -309,7 +309,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -388,7 +388,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -841,7 +841,7 @@
           {
             "name": "homepage",
             "purl": "",
-            "version": "2.9.1"
+            "version": "2.10.0"
           },
           {
             "name": "hpagent",
@@ -1101,7 +1101,7 @@
           {
             "name": "protobufjs",
             "purl": "",
-            "version": "7.6.5"
+            "version": "7.6.6"
           },
           {
             "name": "pump",
