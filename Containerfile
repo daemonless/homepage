@@ -5,7 +5,7 @@
 # --------------------------------------------------------------------------
 
 # syntax=docker/dockerfile:1
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 ARG APP_VERSION=latest
 
 # Extract pre-built app from official upstream image
@@ -27,7 +27,7 @@ LABEL org.opencontainers.image.title="Homepage" \
       org.opencontainers.image.licenses="GPL-3.0" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Automation & Comms" \
       io.daemonless.port="3000" \
       io.daemonless.volumes="/config" \
       io.daemonless.upstream-mode="source" \
