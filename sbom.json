@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T20:59:14Z",
+  "generated": "2027-01-02T08:46:31Z",
   "image": "homepage",
   "tags": {
     "latest": {
-      "app_version": "2.11.0",
+      "app_version": "2.11.1",
       "arch": "amd64",
-      "generated": "2026-12-31T20:58:35Z",
+      "generated": "2027-01-02T08:45:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -476,7 +476,7 @@
           {
             "name": "@grpc/grpc-js",
             "purl": "",
-            "version": "1.14.5"
+            "version": "1.14.7"
           },
           {
             "name": "@grpc/proto-loader",
@@ -841,7 +841,7 @@
           {
             "name": "homepage",
             "purl": "",
-            "version": "2.11.0"
+            "version": "2.11.1"
           },
           {
             "name": "hpagent",
@@ -916,7 +916,7 @@
           {
             "name": "js-yaml",
             "purl": "",
-            "version": "5.5.0"
+            "version": "5.7.0"
           },
           {
             "name": "json-buffer",
@@ -1331,7 +1331,7 @@
           {
             "name": "urbackup-server-api",
             "purl": "",
-            "version": "0.92.6"
+            "version": "0.101.0"
           },
           {
             "name": "use-sync-external-store",
@@ -1371,7 +1371,7 @@
           {
             "name": "ws",
             "purl": "",
-            "version": "8.23.1"
+            "version": "8.23.4"
           },
           {
             "name": "xml-js",
